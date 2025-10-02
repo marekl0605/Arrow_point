@@ -1,0 +1,43 @@
+import type { ORDER_DURATION, ORDER_TYPE } from '~/constants/orders';
+import type { User } from '~/types/user';
+
+export interface UserPreferences {
+  id: number;
+  userId: User['id'];
+  tnsPriceFormat: 'all' | '2' | '3' | '4' | '5' | '6';
+  tnsTimeFormat: 'full' | 'hh:mm:ss' | 'mm:ss';
+  tnsTimeColumnActive: boolean;
+  tnsHighlightBigSizesValue: number;
+  tnsHighlightBigSizesActive: boolean;
+  tnsMinTradeSizeValue: number;
+  tnsMinTradeSizeActive: boolean;
+  tnsMaxTradeSizeValue: number;
+  tnsMaxTradeSizeActive: boolean;
+  oebOrderType: ORDER_TYPE;
+  oebOrderDuration: ORDER_DURATION;
+  oebNumberOfContracts: number;
+  oebBracketsEnabled: boolean;
+  oebBrackets: string;
+  layout: string;
+  domLimitQuotes: boolean;
+  domRecenter: boolean;
+  domDisplayHorizontalLines: boolean;
+  domDisplayVerticalLines: boolean;
+  domShowAccount: boolean;
+  domHidePnl: boolean;
+  domRthDataOnly: boolean;
+  domLock: boolean;
+  domRowHeight: number;
+  domFontSize: number;
+  domFontType: string;
+  domSelectedSymbolId: string;
+  domMicroToggle: boolean;
+  domContract: string;
+  domAccount: string;
+  domOrderDuration: ORDER_DURATION;
+  domNumberOfContracts: number;
+  domBracketsEnabled: boolean;
+  domBrackets: string;
+  domPnlColumn: number;
+  autoConfirmOrders: boolean;
+}

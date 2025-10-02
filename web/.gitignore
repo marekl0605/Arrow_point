@@ -1,0 +1,27 @@
+### React ###
+.DS_Store
+**/node_modules/*
+
+### React Router ###
+**/.react-router/*
+**/build/*
+
+### IDEs ###
+/.idea/*
+.qodo
+qodana.yml
+
+### TradingView Charting Lib ###
+
+src/public/charting_library/*
+src/public/datafeeds/*
+src/app/charting_library/*
+
+### Environment Files ###
+**/.env
+**/.env.*
+!**/.env.example
+
+### NPM lock ###
+package-lock.json
+

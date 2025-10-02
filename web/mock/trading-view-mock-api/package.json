@@ -1,0 +1,13 @@
+{
+  "name": "trading-view-mock-api",
+  "private": true,
+  "scripts": {
+    "start": "bun --bun index.ts",
+    "dev": "bun --bun --watch index.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "bunyan": "^1.8.15",
+    "hono": "^4.8.3"
+  }
+}
